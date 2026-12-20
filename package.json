@@ -1,0 +1,26 @@
+{
+  "name": "ai-subtitle-generator-root",
+  "version": "1.0.0",
+  "description": "AI Subtitle Generator & Video Burn-in Studio powered by Google Gemini",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n \"server,client\" -c \"blue,green\" \"npm run dev:server\" \"npm run dev:client\"",
+    "start": "concurrently -n \"server,client\" -c \"blue,green\" \"npm run start:server\" \"npm run dev:client\"",
+    "start:server": "npm --prefix server start",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build"
+  },
+  "keywords": [
+    "gemini",
+    "subtitles",
+    "ai",
+    "transcription",
+    "ffmpeg"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^10.0.6"
+  }
+}

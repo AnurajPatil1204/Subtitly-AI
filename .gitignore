@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment variables (Secrets)
+.env
+.env.*
+server/.env
+client/.env
+!.env.example
+!server/.env.example
+
+# Sensitive keys, certificates, backups, and local databases
+*.pem
+*.key
+*.bak
+*.sqlite
+
+# Build artifacts
+dist/
+build/
+
+# Media uploads and generated renders
+server/uploads/*
+!server/uploads/.gitkeep
+server/outputs/*
+!server/outputs/.gitkeep
+
+# System & IDE files
+.DS_Store
+Thumbs.db
+*.log
