@@ -184,4 +184,4 @@ Never commit `server/.env` or real API keys to version control.
 
 ## Author
 
-Created by the repository author.
+Anuraj Patil
